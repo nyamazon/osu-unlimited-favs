@@ -88,3 +88,35 @@ button:focus-visible {
     background-color: #f9f9f9;
   }
 }
+
+.osu-fav-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: inherit;
+  min-width: 40px;
+  outline: none;
+}
+
+.osu-fav-icon:focus,
+.osu-fav-icon:focus-visible {
+  outline: none;
+  box-shadow: none;
+}
+
+.osu-fav-icon svg {
+  transition: all 0.2s ease;
+  display: block;
+}
+
+
+
+.osu-fav-icon svg[fill="#FFD700"] {
+  filter: drop-shadow(0 0 3px rgba(255, 215, 0, 0.5));
+}

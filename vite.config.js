@@ -9,9 +9,14 @@ export default defineConfig({
     monkey({
       entry: 'src/main.js',
       userscript: {
-        icon: 'https://vitejs.dev/logo.svg',
-        namespace: 'npm/vite-plugin-monkey',
-        match: ['https://www.google.com/'],
+        name: 'osu-unlimited-favs',
+        namespace: 'osu-unlimited-favs',
+        version: '1.0.0',
+        description: '为osu!提供无限收藏功能',
+        author: 'Neko Reset',
+        icon: 'https://osu.ppy.sh/favicon.ico',
+        match: ['https://osu.ppy.sh/*'],
+        grant: ['none'],
       },
       build: {
         externalGlobals: {
