@@ -14,7 +14,7 @@
 </script>
 
 <template>
-  <div class="page-extra__beatmapsets js-audio--group">
+  <div class="page-extra__beatmapsets js-audio--group" style="margin-bottom: 20px">
     <div
       v-for="beatmap in favorites"
       :key="beatmap.id"
